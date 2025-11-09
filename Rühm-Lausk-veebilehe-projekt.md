@@ -1,8 +1,8 @@
 
 Me teeme leheküljed enda õpetlike hobide kohta.
 Ülesehitus võiks tulla:
-- Pealeht: tutvustab projekti vms
-- isiklikud lehed: enda hobidest/kogemustest teiste silmaringi avardamiseks.
+- Pealeht: tutvustab projekti
+- Isiklikud lehed: enda hobidest/kogemustest teiste silmaringi avardamiseks.
 
 Käitumisnormid:
 - Kuupäevadest peetakse kinni (kuupäevad võivad muutuda)
